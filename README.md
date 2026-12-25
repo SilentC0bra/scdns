@@ -17,7 +17,7 @@ DNS Lookup Tool is an advanced command-line utility for querying various DNS rec
 You can install the tool using pip:
 
 ```bash
-pip install dnsl
+pip install scdns
 ```
 
 Or, install from source:
@@ -32,13 +32,13 @@ pip install .
 After installation, you can use the tool from the command line:
 
 ```bash
-dnsl -d example.com
+scdns -d example.com
 ```
 
 ### Available Options
 
 ```bash
-usage: dnsl [-h] -d DOMAIN [DOMAIN ...] [-t TYPE] [-s SERVER] [--axfr] [--doh]
+usage: scdns [-h] -d DOMAIN [DOMAIN ...] [-t TYPE] [-s SERVER] [--axfr] [--doh]
 
 Advanced DNS Lookup Tool
 
@@ -55,31 +55,31 @@ optional arguments:
 Query all DNS records for a domain:
 
 ```bash
-dnsl -d example.com
+scdns -d example.com
 ```
 
 Query a specific DNS record type:
 
 ```bash
-dnsl -d example.com -t MX
+scdns -d example.com -t MX
 ```
 
 Use a custom DNS server:
 
 ```bash
-dnsl -d example.com -s 8.8.8.8
+scdns -d example.com -s 8.8.8.8
 ```
 
 Perform a DNS-over-HTTPS (DoH) lookup:
 
 ```bash
-dnsl -d example.com --doh
+scdns -d example.com --doh
 ```
 
 Attempt a zone transfer:
 
 ```bash
-dnsl -d example.com --axfr -s ns1.example.com
+scdns -d example.com --axfr -s ns1.example.com
 ```
 
 ## License
